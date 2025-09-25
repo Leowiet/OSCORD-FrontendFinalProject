@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login</title>
+
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="../styles/navbar.css" />
+        <link rel="stylesheet" href="../styles/cart.css" />
+    </head>
+    <body>
+        <nav
+            id="main-navbar"
+            class="navbar navbar-expand-lg"
+            role="navigation"
+            aria-label="Main navigation"
+        >
+            <div class="container">
+                <a
+                    id="shopify-logo"
+                    class="navbar-brand"
+                    href="../pages/home.html"
+                    aria-label="Shopify Homepage"
+                >
+                    Shopify
+                </a>
+
+                <button
+                    id="navbar-toggler"
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbar-collapse"
+                    aria-controls="navbar-collapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation menu"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div id="navbar-collapse" class="collapse navbar-collapse">
+                    <ul
+                        id="navbar-nav"
+                        class="navbar-nav me-auto mb-2 mb-lg-0"
+                        role="menubar"
+                    >
+                        <li class="nav-item" role="none">
+                            <a
+                                class="nav-link active"
+                                href="home.html"
+                                role="menuitem"
+                                aria-current="page"
+                            >
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a
+                                class="nav-link"
+                                href="../pages/home.html"
+                                role="menuitem"
+                            >
+                                Products
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div
+                        id="auth-buttons"
+                        class="d-flex flex-column flex-lg-row"
+                    >
+                        <a
+                            id="login-btn"
+                            class="btn btn-outline-primary"
+                            href="../pages/login.html"
+                            role="button"
+                        >
+                            Login
+                        </a>
+                        <a
+                            id="signup-btn"
+                            class="btn btn-primary"
+                            href="../pages/signup.html"
+                            role="button"
+                        >
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <section class="mt-6" id="cart">
+            <div class="container cart-container">
+                <h1 class="cart-title">Your Cart</h1>
+
+                <div id="cartContent">
+                    <div id="cartItems">
+                        <!--Cart Items-->
+                    </div>
+
+                    <div class="cart-summary" id="cartSummary">
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>Free</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Total:</span>
+                            <span id="total">$0.00</span>
+                        </div>
+                        <button class="btn-confirm" onclick="confirmOrder()">
+                            Confirm Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="empty-cart" id="emptyCart" style="display: none">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>Your cart is empty</h3>
+                    <p>Add some products to get started!</p>
+                    <a
+                        href="../pages/home.html"
+                        class="btn-confirm"
+                        style="
+                            display: inline-block;
+                            width: auto;
+                            padding: 12px 30px;
+                            margin-top: 20px;
+                            text-decoration: none;
+                        "
+                    >
+                        Start Shopping
+                    </a>
+                </div>
+
+                <div class="order-success" id="orderSuccess">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="success-title">Order Confirmed!</div>
+                    <div class="success-message">
+                        Thank you for your purchase. Your order has been placed
+                        successfully and will be processed soon.
+                    </div>
+                    <a
+                        href="../pages/home.html"
+                        class="btn-confirm"
+                        style="
+                            display: inline-block;
+                            width: auto;
+                            padding: 12px 30px;
+                            text-decoration: none;
+                        "
+                    >
+                        Continue Shopping
+                    </a>
+                </div>
+            </div>
+        </section>
+        <script src="../function/cart.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

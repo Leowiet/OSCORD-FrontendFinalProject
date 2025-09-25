@@ -1,0 +1,209 @@
+body {
+    padding-top: 0px;
+    margin-bottom: 100px;
+}
+
+#main-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border-bottom: 1px solid #e8e8e8;
+    padding: 0.75rem 0;
+    margin-bottom: 100px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+    transition: all 0.3s ease;
+}
+
+#shopify-logo {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #5c6ac4;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    transition: color 0.3s ease;
+}
+
+#shopify-logo:hover {
+    color: #4c5bb8;
+}
+
+#navbar-nav .nav-link {
+    color: #2c2c2c;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 1.25rem !important;
+    margin: 0 0.25rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#navbar-nav .nav-link:hover {
+    color: #5c6ac4;
+    background-color: #f8f9ff;
+    transform: translateY(-1px);
+}
+
+#navbar-nav .nav-link:focus {
+    outline: 2px solid #5c6ac4;
+    outline-offset: 2px;
+}
+
+#navbar-nav .nav-link.active {
+    color: #5c6ac4;
+    background-color: #f0f2ff;
+}
+
+#auth-buttons .btn {
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 6px;
+    margin-left: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+#login-btn {
+    color: #5c6ac4;
+    border: 1px solid #5c6ac4;
+    background-color: transparent;
+}
+
+#login-btn:hover {
+    color: #ffffff;
+    background-color: #5c6ac4;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(92, 106, 196, 0.3);
+}
+
+#signup-btn {
+    color: #ffffff;
+    background-color: #5c6ac4;
+    border: 1px solid #5c6ac4;
+}
+
+#signup-btn:hover {
+    background-color: #4c5bb8;
+    border-color: #4c5bb8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(92, 106, 196, 0.4);
+}
+
+#navbar-toggler {
+    border: none;
+    padding: 0.25rem 0.5rem;
+    color: #5c6ac4;
+}
+
+#navbar-toggler:focus {
+    box-shadow: 0 0 0 0.25rem rgba(92, 106, 196, 0.25);
+}
+
+#navbar-toggler .navbar-toggler-icon {
+    background-image: none;
+    width: 24px;
+    height: 18px;
+    position: relative;
+    transform: rotate(0deg);
+    transition: 0.5s ease-in-out;
+}
+
+#navbar-toggler .navbar-toggler-icon::before,
+#navbar-toggler .navbar-toggler-icon::after,
+#navbar-toggler .navbar-toggler-icon {
+    content: "";
+    display: block;
+    height: 3px;
+    background-color: #5c6ac4;
+    border-radius: 2px;
+    transition: 0.3s ease-in-out;
+}
+
+#navbar-toggler .navbar-toggler-icon::before {
+    position: absolute;
+    top: -8px;
+    width: 100%;
+}
+
+#navbar-toggler .navbar-toggler-icon::after {
+    position: absolute;
+    bottom: -8px;
+    width: 100%;
+}
+
+#navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+    background-color: transparent;
+}
+
+#navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+    transform: rotate(45deg);
+    top: 0;
+}
+
+#navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::after {
+    transform: rotate(-45deg);
+    bottom: 0;
+}
+
+@media (max-width: 991.98px) {
+    #navbar-collapse {
+        background-color: #ffffff;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        margin-top: 1rem;
+        padding: 1.5rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        border: 1px solid #e8e8e8;
+        border-top: none;
+    }
+
+    #navbar-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #navbar-nav .nav-link {
+        padding: 1rem 1.25rem !important;
+        margin: 0;
+        border-radius: 8px;
+        font-size: 1rem;
+        border-bottom: 1px solid #f0f0f0;
+        transition: all 0.3s ease;
+    }
+
+    #navbar-nav .nav-link:last-child {
+        border-bottom: none;
+    }
+
+    #navbar-nav .nav-link:hover {
+        background-color: #f8f9ff;
+        padding-left: 1.5rem !important;
+    }
+
+    #auth-buttons {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 2px solid #f0f0f0;
+        gap: 0.75rem;
+    }
+
+    #auth-buttons .btn {
+        width: 100%;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    .navbar > .container {
+        position: relative;
+    }
+}
+
+#navbar-collapse.collapsing {
+    transition: height 0.35s ease;
+}
