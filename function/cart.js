@@ -33,11 +33,11 @@ function loadCart() {
                 </div>
                 <div class="quantity-controls">
                     <button class="quantity-btn" onclick="decreaseQuantity(${item.id})">
-                        <i class="fas fa-minus"></i>
+                        <i class="fas fa-minus"> - </i>
                     </button>
                     <span class="quantity-display" id="quantity-${item.id}">${item.quantity}</span>
                     <button class="quantity-btn" onclick="increaseQuantity(${item.id})">
-                        <i class="fas fa-plus"></i>
+                        <i class="fas fa-plus"> + </i>
                     </button>
                 </div>
                 <button class="remove-btn" onclick="removeItem(${item.id})">
